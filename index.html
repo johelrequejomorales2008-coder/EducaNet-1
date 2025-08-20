@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>EducaNet — Plataforma Corporativa</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="EducaNet logo" class="logo"/>
+        <div><h1>EducaNet</h1><p class="tag">Aprendizaje confiable y profesional</p></div>
+      </div>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#idepunp">Ciclo IDEPUNP</a>
+        <a href="#obras">Obras</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button id="themeToggle" class="theme">Modo</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h2>Bienvenido a EducaNet</h2>
+          <p>Somos una plataforma educativa reconocida que agrupa recursos de calidad para estudiantes y docentes. Accede a cursos, materiales descargables y guías prácticas.</p>
+          <div class="actions">
+            <a href="#cursos" class="btn primary">Ver catálogo</a>
+            <a href="#contacto" class="btn outline">Contáctanos</a>
+          </div>
+          <div class="stats">
+            <div><strong>15</strong><span>Cursos</span></div>
+            <div><strong>+10</strong><span>Asociados</span></div>
+            <div><strong>24/7</strong><span>Acceso</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero-edu.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section id="cursos" class="section">
+      <div class="wrap">
+        <h2>Catálogo por materias</h2>
+        <div class="controls">
+          <input id="search" placeholder="Buscar curso, p.ej. 'razonamiento'"/>
+          <select id="filter">
+            <option value="Todas">Todas</option>
+            <option>Matemáticas</option>
+            <option>Razonamiento</option>
+            <option>Lenguaje</option>
+            <option>Ciencias</option>
+            <option>Sociales</option>
+          </select>
+        </div>
+        <div id="grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="idepunp" class="section alt">
+      <div class="wrap">
+        <h2>Ciclo IDEPUNP (Sept - Dic 2022)</h2>
+        <p>Materiales organizados por materia — recursos en Drive y clases grabadas.</p>
+        <ul class="ideplist">
+          <li><a href="https://denismatcv.blogspot.com/p/razonamiento-verbal.html" target="_blank">Razonamiento Verbal — recurso original</a></li>
+          <li><a href="https://drive.google.com/drive/folders/1-example-aritmetica" target="_blank">Aritmética — material</a></li>
+          <li><a href="https://drive.google.com/drive/folders/1-example-algebra" target="_blank">Álgebra — material</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="obras" class="section">
+      <div class="wrap">
+        <h2>Obras literarias (descarga gratuita)</h2>
+        <p>Recopilación de textos clásicos disponibles para descarga y estudio.</p>
+        <div class="books">
+          <div class="book">
+            <h4>Obra: Tradiciones Peruanas</h4>
+            <p>Edición digital para lectura y análisis.</p>
+            <a href="https://drive.google.com/drive/folders/1-example-books" target="_blank" class="btn">Descargar</a>
+          </div>
+          <div class="book">
+            <h4>Obra: Antología de cuentos</h4>
+            <p>Selección de cuentos clásicos y modernos.</p>
+            <a href="https://drive.google.com/drive/folders/1-example-books2" target="_blank" class="btn">Descargar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="wrap">
+        <h2>Contacto</h2>
+        <p>¿Interesado en colaborar con EducaNet o necesitas soporte? Escríbenos.</p>
+        <form id="contactForm" class="contact-form">
+          <label>Nombre<input name="name" required/></label>
+          <label>Correo<input name="email" type="email" required/></label>
+          <label>Mensaje<textarea name="message" rows="4" required></textarea></label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Enviar</button>
+            <span id="formMsg" class="form-msg" role="status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="partners">
+        <h4>Academias asociadas</h4>
+        <ul>
+          <li><a href="https://pamer.edu.pe" target="_blank">Pamer</a></li>
+          <li><a href="https://cepre.unp.edu.pe" target="_blank">CEPRe</a></li>
+          <li><a href="#" target="_blank">Academia Norte</a></li>
+        </ul>
+      </div>
+      <div class="rights">© 2025 EducaNet — Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
